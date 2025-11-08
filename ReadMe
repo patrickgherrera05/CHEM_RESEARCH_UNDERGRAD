@@ -1,0 +1,33 @@
+qe-monomer-screening/
+│
+├── README.md                 ← overview & research goals
+├── LICENSE                   ← open license (MIT or CC-BY)
+├── environment.yml            ← dependencies (e.g., conda env)
+│
+├── input_files/               ← QE input files
+│   ├── silicon.in
+│   ├── monomer_X.relax.in
+│   └── slab_monomer_X.scf.in
+│
+├── pseudopotentials/          ← .UPF files (Si, Pb, I, C, N, H)
+│
+├── scripts/                   ← Python utilities
+│   ├── parse_qe_output.py     ← extract E_total, E_bind, E_gap
+│   ├── plot_results.py        ← generate binding vs gap plots
+│   └── batch_run.sh           ← automate QE runs
+│
+├── results/
+│   ├── energies.csv           ← table of monomer data
+│   └── figures/
+│       ├── binding_vs_gap.png
+│       └── band_structure.png
+│
+├── docs/                      ← explanation & methodology
+│   ├── methodology.md
+│   ├── qe_setup_guide.md
+│   └── visualization_tools.md
+│
+└── notebooks/                 ← Jupyter notebooks
+    ├── data_analysis.ipynb
+    └── optical_properties.ipynb
+
